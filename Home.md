@@ -31,4 +31,24 @@
     <td>startsWith(String)</td>
     <td>Indica si un String comienza con otro String o no</td>
   </tr>
+  <tr>
+    <td>substring(int, int)</td>
+    <td>Devuelve un String extraído de otro</td>
+  </tr>
+  <tr>
+    <td>toLowerCase()</td>
+    <td>Convierte en minúsculas (puede tener en cuenta el locale)</td>
+  </tr>
+  <tr>
+    <td>toUpperCase()</td>
+    <td>Convierte en mayúsculas (puede tener en cuenta el locale)</td>
+  </tr>
+  <tr>
+    <td>trim()</td>
+    <td>Elimina los espacios en blanco al comienzo y final de la cadena</td>
+  </tr>
+  <tr>
+    <td>valueOf()</td>
+    <td>Devuelve la representación como String de sus argumentos. Admite Object, arrays de caracteres y los tipos primitivos</td>
+  </tr>
 </table>
